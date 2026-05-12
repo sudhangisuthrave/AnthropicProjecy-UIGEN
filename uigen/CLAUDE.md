@@ -74,3 +74,4 @@ Defines Claude's persona, tool-use rules, and code conventions for generated com
 - Contexts (`FileSystemContext`, `ChatContext`) are the primary state layer — prefer updating them over local state for anything VFS or chat related
 - All function parameters must have type annotations
 - Use descriptive variable names (no single-letter variables or cryptic abbreviations)
+- Use comments sparingly — only comment complex code where the intent isn't obvious
